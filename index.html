@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no" />
+    <title>Sevillanas de Feria — Invitación 2026</title>
+    <link rel="stylesheet" href="styles.css" />
+    <!-- Phaser 3 via CDN (sin instalación) -->
+    <script src="https://cdn.jsdelivr.net/npm/phaser@3.80.1/dist/phaser.min.js"></script>
+  </head>
+  <body>
+    <noscript>
+      <div class="noscript">Necesitas activar JavaScript para jugar.</div>
+    </noscript>
+
+    <div id="app">
+      <div id="game"></div>
+      <!-- Botonera táctil (siempre visible durante el juego) -->
+      <div id="controls" class="controls" aria-label="Controles">
+        <button class="control" data-action="left" aria-label="Izquierda">
+          <span class="icon">⬅️</span>
+          <span class="label">Izq</span>
+        </button>
+        <button class="control" data-action="right" aria-label="Derecha">
+          <span class="icon">➡️</span>
+          <span class="label">Der</span>
+        </button>
+        <button class="control" data-action="clap" aria-label="Palmas">
+          <span class="icon">👏</span>
+          <span class="label">Palmas</span>
+        </button>
+        <button class="control" data-action="turn" aria-label="Giro">
+          <span class="icon">🔄</span>
+          <span class="label">Giro</span>
+        </button>
+      </div>
+    </div>
+
+    <script type="module" src="src/main.js"></script>
+  </body>
+</html>
